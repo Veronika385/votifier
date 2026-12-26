@@ -1,1 +1,5 @@
-# Научиться хранить планы по дням и получать список дел ан день
+def single_number(nums):
+    result = 0
+    for num in nums:
+        result ^= num 
+    return result
